@@ -1,1 +1,1 @@
-{ "cleanUrls": true, "trailingSlash": true, "redirects": [{ "source": "/_template/(.*)", "destination": "/", "statusCode": 302 }] }
+{"cleanUrls": true, "trailingSlash": true, "redirects": [{"source": "/_template/(.*)", "destination": "/", "statusCode": 302}], "rewrites": [{"source": "/o/:slug.gif", "destination": "/api/open?slug=:slug"}]}
